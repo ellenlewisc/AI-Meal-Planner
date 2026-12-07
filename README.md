@@ -78,6 +78,5 @@ The tests don't need Docker running.
 
 - [ ] A weekly meal plan with a shopping list
 - [ ] Filtering by tags and cooking time ("vegan dinners under 30 minutes")
-- [ ] Combining it with my bank data to plan meals on a budget
 - [ ] A simple web UI
 - [ ] A set of test questions to measure how good the answers are
