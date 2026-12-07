@@ -1,0 +1,92 @@
+[
+  {
+    "id": "chickpea-curry",
+    "title": "Weeknight Chickpea Curry",
+    "servings": 4,
+    "minutes": 25,
+    "tags": ["vegan", "quick", "dinner", "gluten-free"],
+    "ingredients": ["2 cans chickpeas, drained", "1 can coconut milk", "1 onion, diced", "3 cloves garlic", "1 tbsp curry powder", "1 can diced tomatoes", "2 cups spinach", "rice to serve"],
+    "steps": ["Soften the onion and garlic in oil.", "Stir in curry powder for 1 minute.", "Add tomatoes, coconut milk and chickpeas; simmer 15 minutes.", "Wilt in the spinach and serve over rice."]
+  },
+  {
+    "id": "sheet-pan-tofu",
+    "title": "Sheet Pan Lemon Tofu and Potatoes",
+    "servings": 4,
+    "minutes": 45,
+    "tags": ["vegan", "dinner", "one-pan", "high-protein"],
+    "ingredients": ["2 blocks extra-firm tofu, pressed and cubed", "1.5 lb baby potatoes, halved", "1 lemon", "4 cloves garlic", "3 tbsp olive oil", "1 tbsp cornstarch", "1 tsp dried oregano", "salt and pepper"],
+    "steps": ["Heat oven to 425F.", "Toss tofu with cornstarch, then toss tofu and potatoes with oil, garlic, oregano, lemon juice, salt and pepper.", "Roast 35-40 minutes, flipping halfway, until tofu is crisp and potatoes are tender."]
+  },
+  {
+    "id": "overnight-oats",
+    "title": "Peanut Butter Overnight Oats",
+    "servings": 1,
+    "minutes": 5,
+    "tags": ["vegan", "breakfast", "make-ahead", "quick"],
+    "ingredients": ["1/2 cup rolled oats", "2/3 cup oat milk", "1 tbsp chia seeds", "1 tbsp peanut butter", "1 tsp maple syrup", "1/2 banana, sliced"],
+    "steps": ["Stir oats, oat milk, chia seeds, peanut butter and maple syrup in a jar.", "Refrigerate overnight.", "Top with banana before eating."]
+  },
+  {
+    "id": "black-bean-tacos",
+    "title": "Smoky Black Bean Tacos",
+    "servings": 4,
+    "minutes": 20,
+    "tags": ["vegan", "quick", "dinner", "budget", "gluten-free"],
+    "ingredients": ["2 cans black beans, drained", "1 tsp smoked paprika", "1 tsp cumin", "8 corn tortillas", "1 avocado", "1/2 red onion, diced", "1 lime", "salsa"],
+    "steps": ["Warm beans with paprika, cumin and a splash of water, mashing lightly.", "Char the tortillas in a dry pan.", "Fill with beans, avocado, onion, salsa and a squeeze of lime."]
+  },
+  {
+    "id": "teriyaki-tempeh-bowl",
+    "title": "Teriyaki Tempeh Rice Bowl",
+    "servings": 2,
+    "minutes": 30,
+    "tags": ["vegan", "dinner", "high-protein"],
+    "ingredients": ["8 oz tempeh, sliced", "1 cup rice", "3 tbsp soy sauce", "1 tbsp maple syrup", "1 tsp grated ginger", "1 cucumber", "1 carrot", "1 cup shelled edamame", "sesame seeds"],
+    "steps": ["Cook the rice.", "Mix soy sauce, maple syrup and ginger.", "Pan-fry tempeh until golden, then glaze with the sauce.", "Serve over rice with sliced cucumber, carrot, edamame and sesame seeds."]
+  },
+  {
+    "id": "lentil-soup",
+    "title": "Red Lentil Soup",
+    "servings": 6,
+    "minutes": 35,
+    "tags": ["vegan", "soup", "budget", "make-ahead", "gluten-free"],
+    "ingredients": ["1.5 cups red lentils", "1 onion", "2 carrots", "2 cloves garlic", "1 tsp cumin", "6 cups vegetable broth", "1 lemon"],
+    "steps": ["Saute onion, carrot and garlic until soft.", "Add cumin, lentils and broth; simmer 20 minutes.", "Blend partially and finish with lemon juice."]
+  },
+  {
+    "id": "pasta-primavera",
+    "title": "Pasta Primavera with Lemon Breadcrumbs",
+    "servings": 4,
+    "minutes": 25,
+    "tags": ["vegan", "pasta", "dinner"],
+    "ingredients": ["12 oz penne", "1 zucchini", "1 red bell pepper", "1 cup cherry tomatoes", "1 cup peas", "2 cloves garlic", "2 tbsp nutritional yeast", "1/2 cup panko", "1 lemon", "olive oil"],
+    "steps": ["Boil the pasta.", "Toast panko in olive oil with lemon zest until golden; set aside.", "Saute garlic, zucchini and pepper; add tomatoes and peas.", "Toss with pasta, a splash of pasta water and nutritional yeast; top with the breadcrumbs."]
+  },
+  {
+    "id": "tofu-fried-rice",
+    "title": "Leftover Tofu Fried Rice",
+    "servings": 2,
+    "minutes": 15,
+    "tags": ["vegan", "quick", "budget", "leftovers"],
+    "ingredients": ["3 cups cooked cold rice", "1 block firm tofu, crumbled", "1/4 tsp turmeric", "1 cup frozen peas and carrots", "3 green onions", "2 tbsp soy sauce", "1 tsp sesame oil"],
+    "steps": ["Fry the crumbled tofu with turmeric until golden and set aside.", "Stir-fry the vegetables, then the rice until crisp.", "Return tofu, add soy sauce, sesame oil and green onions."]
+  },
+  {
+    "id": "three-bean-chili",
+    "title": "Three Bean Chili",
+    "servings": 6,
+    "minutes": 45,
+    "tags": ["vegan", "high-protein", "dinner", "make-ahead", "gluten-free"],
+    "ingredients": ["1 onion", "1 bell pepper", "1 can kidney beans", "1 can black beans", "1 can pinto beans", "1 can crushed tomatoes", "1 cup frozen corn", "2 tbsp chili powder", "1 tsp cumin"],
+    "steps": ["Saute onion and pepper until soft.", "Add spices, beans, corn and tomatoes.", "Simmer 30 minutes, stirring occasionally."]
+  },
+  {
+    "id": "mediterranean-hummus-wraps",
+    "title": "Mediterranean Hummus Wraps",
+    "servings": 2,
+    "minutes": 10,
+    "tags": ["vegan", "lunch", "no-cook", "quick"],
+    "ingredients": ["2 large tortillas", "1/2 cup hummus", "1 cucumber", "1 cup cherry tomatoes", "1/4 cup kalamata olives", "1/4 red onion", "handful of lettuce", "1 tbsp red wine vinegar"],
+    "steps": ["Spread hummus on the tortillas.", "Toss chopped cucumber, tomatoes, olives and onion with the vinegar.", "Layer lettuce and the salad on the hummus, roll up tightly and slice in half."]
+  }
+]

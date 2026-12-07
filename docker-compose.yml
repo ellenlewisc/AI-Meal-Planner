@@ -1,0 +1,54 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+      CHROMA_HOST: chroma
+      CHROMA_PORT: 8000
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      chroma:
+        condition: service_started
+      ollama:
+        condition: service_healthy
+
+  chroma:
+    image: chromadb/chroma:1.5.9
+    ports:
+      # Localhost only: none of these services have authentication.
+      - "127.0.0.1:8001:8000"
+    volumes:
+      - chroma-data:/data
+
+  ollama:
+    image: ollama/ollama:0.40.21
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - ollama-models:/root/.ollama
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  # One-shot job: downloads the models into the shared volume, then exits.
+  ollama-pull:
+    image: ollama/ollama:0.40.21
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["/bin/sh", "-c", "ollama pull ${CHAT_MODEL:-llama3.2:3b} && ollama pull ${EMBED_MODEL:-nomic-embed-text}"]
+    depends_on:
+      ollama:
+        condition: service_healthy
+    restart: "no"
+
+volumes:
+  chroma-data:
+  ollama-models:
